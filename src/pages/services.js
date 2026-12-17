@@ -17,7 +17,6 @@ export default function Services() {
   const [activeCard, setActiveCard] = useState(null);
   const [activeSubarea, setActiveSubarea] = useState(null);
 
-  // 🔹 Mapa de íconos por área
   const iconMap = {
     legal: <FaBalanceScale className="text-5xl text-white" />,
     accounting: <FaCalculator className="text-5xl text-white" />,
@@ -36,7 +35,7 @@ export default function Services() {
 
   return (
     <div className="min-h-screen flex flex-col font-sans bg-white text-[#1E2E45]">
-      {/* 🔷 Sección principal */}
+
       <motion.main
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
@@ -65,7 +64,7 @@ export default function Services() {
             {t.subtitle}
           </motion.p>
 
-          {/* 🔹 Tarjetas de áreas */}
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {t.areas.map((area, index) => (
               <motion.div
@@ -78,7 +77,7 @@ export default function Services() {
                 className="relative bg-white/10 border border-white/20 rounded-3xl p-8 backdrop-blur-lg shadow-xl hover:shadow-2xl hover:bg-white/20 hover:-translate-y-2 transition-all duration-500 cursor-pointer"
               >
                 <div className="flex justify-center mb-4">
-                  {/* 🔹 Renderiza el ícono según el área */}
+
                   {iconMap[area.key]}
                 </div>
 
@@ -110,7 +109,7 @@ export default function Services() {
                   </motion.span>
                 </button>
 
-                {/* 🔹 Contenido desplegable */}
+
                 <AnimatePresence>
                   {activeCard === index && (
                     <motion.div
@@ -169,7 +168,7 @@ export default function Services() {
         </div>
       </motion.main>
 
-      {/* 🔷 Filosofía */}
+
       <motion.section
         initial={{ opacity: 0, y: 50 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -195,7 +194,7 @@ export default function Services() {
         </div>
       </motion.section>
 
-      {/* 🔷 Por qué elegirnos */}
+
       <motion.section
         initial={{ opacity: 0, y: 50 }}
         whileInView={{ opacity: 1, y: 0 }}

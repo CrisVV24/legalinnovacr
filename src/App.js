@@ -3,7 +3,6 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Navbar from "./components/navbar";
 import { LanguageProvider } from "./components/idiomas";
 
-// Importar los componentes directamente
 import HomePage from "./pages/home";
 import ServicesPage from "./pages/services";
 import TeamPage from "./pages/team";

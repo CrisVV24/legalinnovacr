@@ -12,7 +12,7 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col font-sans bg-gradient-to-b from-[#1E2E45]/10 to-white text-[#1E2E45]">
 
-      {/* Sección principal */}
+
       <motion.header
         className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center px-8 md:px-16 py-16"
         initial={{ opacity: 0, y: -30 }}
@@ -45,7 +45,7 @@ export default function HomePage() {
         </motion.aside>
       </motion.header>
 
-      {/* --- SECCIÓN DE CASOS --- */}
+
       <motion.section
         className="px-8 md:px-16 py-20 bg-white"
         initial={{ opacity: 0 }}
@@ -58,7 +58,7 @@ export default function HomePage() {
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-          {/* Lista de casos */}
+
           <div className="space-y-6">
             {t.cases.map((text, i) => (
               <div key={i} className="flex items-start space-x-3">
@@ -74,7 +74,7 @@ export default function HomePage() {
             </Link>
           </div>
 
-          {/* Imágenes */}
+
           <div className="grid grid-cols-2 grid-rows-2 gap-4">
             <img
               src="/images/carroinicio.png"
@@ -100,7 +100,7 @@ export default function HomePage() {
         </div>
       </motion.section>
 
-      {/* --- NUEVA SECCIÓN: BUFETES ALIADOS (Diseño minimalista con logos grandes) --- */}
+
         <motion.section
           className="px-8 md:px-16 py-24 bg-gradient-to-t"
           initial={{ opacity: 0, y: 30 }}
@@ -118,7 +118,7 @@ export default function HomePage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-            {/* Bufete 1 */}
+
             <motion.div
               whileHover={{ scale: 1.05 }}
               transition={{ duration: 0.3 }}
@@ -131,7 +131,7 @@ export default function HomePage() {
               />
             </motion.div>
 
-            {/* Bufete 2 */}
+
             <motion.div
               whileHover={{ scale: 1.05 }}
               transition={{ duration: 0.3 }}

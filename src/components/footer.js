@@ -9,9 +9,6 @@ export default function Footer() {
 
   const scrollToTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
 
-  // ======================================================
-  // 🌍 TEXTOS POR IDIOMA
-  // ======================================================
   const texts = {
     es: {
       about: "Sobre Nosotros",
@@ -56,18 +53,12 @@ export default function Footer() {
 
   const t = texts[language];
 
-  // ======================================================
-  // 🏳️ SELECTOR DE IDIOMA (BANDERAS)
-  // ======================================================
   const flags = [
     { code: "es", src: "https://flagcdn.com/w40/es.png", alt: "Español" },
     { code: "en", src: "https://flagcdn.com/w40/gb.png", alt: "English" },
     { code: "fr", src: "https://flagcdn.com/w40/fr.png", alt: "Français" },
   ];
 
-  // ======================================================
-  // 🌐 FUNCIÓN PARA CAMBIAR IDIOMA + SCROLL + TRANSICIÓN
-  // ======================================================
   const handleLanguageChange = (code) => {
     if (language !== code) {
       toggleLanguage(code);
@@ -80,19 +71,19 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row gap-8 items-start justify-between border-t border-gray-700 pt-10">
         <AnimatePresence mode="wait">
           <motion.div
-            key={language} // 👈 Hace la animación al cambiar idioma
+            key={language}
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.4 }}
             className="w-full flex flex-col md:flex-row gap-8 items-start justify-between"
           >
-            {/* ABOUT US */}
+
             <div className="flex-1 space-y-4 text-left">
               <h3 className="text-white font-semibold text-xl">{t.about}</h3>
               <p className="text-sm leading-relaxed">{t.description}</p>
 
-              {/* Social Icons */}
+
               <div className="flex space-x-4 mt-4">
                 <a
                   href="https://www.facebook.com/LegalInnovaCR/?locale=es_LA"
@@ -129,7 +120,7 @@ export default function Footer() {
               </div>
             </div>
 
-            {/* SERVICES */}
+
             <div className="flex-1 space-y-4 text-left md:text-center">
               <h3 className="text-white font-semibold text-xl">{t.services}</h3>
               <ul className="space-y-2 text-sm">
@@ -147,7 +138,7 @@ export default function Footer() {
               </ul>
             </div>
 
-            {/* CONTACT */}
+
             <div className="flex-1 space-y-4 text-left">
               <h3 className="text-white font-semibold text-xl">{t.contact}</h3>
               <ul className="space-y-2 text-sm">
@@ -157,7 +148,7 @@ export default function Footer() {
                 <li>{t.schedule}</li>
               </ul>
 
-              {/* Language Selector */}
+
               <div className="mt-6 flex items-center space-x-3">
                 {flags.map((flag) => (
                   <button

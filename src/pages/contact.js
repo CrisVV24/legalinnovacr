@@ -15,7 +15,7 @@ export default function ContactPage() {
   const { language, translations } = useLanguage();
   const t = translations[language].contact;
 
-  const [status, setStatus] = useState(null); // success | error | null
+  const [status, setStatus] = useState(null);
 
   const sendEmail = (e) => {
     e.preventDefault();
@@ -31,7 +31,7 @@ export default function ContactPage() {
         () => {
           setStatus("success");
           form.current.reset();
-          setTimeout(() => setStatus(null), 4000); // desaparece después de 4s
+          setTimeout(() => setStatus(null), 4000);
         },
         (error) => {
           console.error("Error:", error);
@@ -43,7 +43,7 @@ export default function ContactPage() {
 
   return (
     <div className="min-h-screen flex flex-col font-sans text-[#1E2E45] bg-gray-50 relative">
-      {/* ✅ Mensaje visual animado */}
+
       <AnimatePresence>
         {status && (
           <motion.div
@@ -62,7 +62,7 @@ export default function ContactPage() {
       </AnimatePresence>
 
       <section className="flex flex-col md:flex-row justify-center items-start max-w-7xl mx-auto px-6 md:px-10 py-16 gap-10">
-        {/* Columna izquierda */}
+
         <motion.div
           className="flex-1"
           initial={{ opacity: 0, x: -50 }}
@@ -80,7 +80,7 @@ export default function ContactPage() {
             {t.subtitle}
           </p>
 
-          {/* Tarjetas de contacto */}
+
           <motion.div
             className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-10"
             initial={{ opacity: 0, y: 40 }}
@@ -88,7 +88,7 @@ export default function ContactPage() {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            {/* Llamada */}
+
             <div className="bg-white shadow-md rounded-2xl p-6 text-center hover:shadow-lg transition">
               <div className="bg-blue-700/60 w-12 h-12 flex items-center justify-center rounded-xl mx-auto mb-3">
                 <FaPhoneAlt className="text-[#1E2E45] text-xl" />
@@ -103,7 +103,7 @@ export default function ContactPage() {
               </a>
             </div>
 
-            {/* Chat */}
+
             <div className="bg-white shadow-md rounded-2xl p-6 text-center hover:shadow-lg transition">
               <div className="bg-[#25D366]/90 w-12 h-12 flex items-center justify-center rounded-xl mx-auto mb-3">
                 <FaWhatsapp className="text-[#075E54] text-xl" />
@@ -118,7 +118,7 @@ export default function ContactPage() {
               </a>
             </div>
 
-            {/* Ubicación */}
+
             <div className="bg-white shadow-md rounded-2xl p-6 text-center hover:shadow-lg transition">
               <div className="bg-orange-300 w-12 h-12 flex items-center justify-center rounded-xl mx-auto mb-3">
                 <FaMapMarkerAlt className="text-orange-500 text-xl" />
@@ -134,7 +134,7 @@ export default function ContactPage() {
             </div>
           </motion.div>
 
-          {/* Tarjetas grandes */}
+
           <motion.div
             className="grid grid-cols-1 sm:grid-cols-2 gap-6"
             initial={{ opacity: 0, y: 40 }}
@@ -166,7 +166,7 @@ export default function ContactPage() {
           </motion.div>
         </motion.div>
 
-        {/* Columna derecha - Formulario */}
+
         <motion.div
           className="flex-1 bg-white shadow-lg rounded-2xl p-10"
           initial={{ opacity: 0, x: 50 }}
@@ -185,7 +185,7 @@ export default function ContactPage() {
                 <label className="block text-sm font-medium mb-1 text-[#1E2E45]">
                   {t.form.nameLabel}
                 </label>
-                <input
+                <inpu
                   required
                   name="name"
                   placeholder={t.form.placeholders.name}
@@ -196,7 +196,7 @@ export default function ContactPage() {
                 <label className="block text-sm font-medium mb-1 text-[#1E2E45]">
                   {t.form.emailLabel}
                 </label>
-                <input
+                <inpu
                   required
                   name="email"
                   type="email"
@@ -211,7 +211,7 @@ export default function ContactPage() {
                 <label className="block text-sm font-medium mb-1 text-[#1E2E45]">
                   {t.form.phoneLabel}
                 </label>
-                <input
+                <inpu
                   name="phone"
                   placeholder={t.form.placeholders.phone}
                   className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#0B1C2C]"

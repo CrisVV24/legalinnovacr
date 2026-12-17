@@ -5,7 +5,6 @@ const LanguageContext = createContext();
 export const LanguageProvider = ({ children }) => {
   const [language, setLanguage] = useState("es");
 
-  // 🔄 Cargar idioma guardado en localStorage al iniciar
   useEffect(() => {
     const savedLang = localStorage.getItem("selectedLanguage");
     if (savedLang) setLanguage(savedLang);
@@ -15,13 +14,7 @@ export const LanguageProvider = ({ children }) => {
     setLanguage(langCode);
     localStorage.setItem("selectedLanguage", langCode);
   };
-  // ======================================================
-  // 🗣️ TRADUCCIONES COMPLETAS
-  // ======================================================
   const translations = {
-    // ======================================================
-    // 🇪🇸 ESPAÑOL
-    // ======================================================
     es: {
       home: {
         trust: "Representación de Confianza",
@@ -47,9 +40,6 @@ export const LanguageProvider = ({ children }) => {
           "Alianzas estratégicas con firmas legales de confianza.",
       },
 
-      // ======================================================
-      // ⚖️ ÁREAS DE PRÁCTICA
-      // ======================================================
       practiceAreas: {
         mainTitle: "Áreas de Especialización",
         subtitle:
@@ -248,9 +238,6 @@ export const LanguageProvider = ({ children }) => {
         },
       },
 
-      // ======================================================
-      // 👥 EQUIPO
-      // ======================================================
       teamPage: {
         mainTitle: "¿Quiénes Somos?",
         subtitle:
@@ -273,7 +260,7 @@ export const LanguageProvider = ({ children }) => {
             bio: "El MSc. Manuel Emilio Soto Aguilar es un abogado comprometido con la justicia y la docencia, licenciado en Derecho por la Universidad de Costa Rica. con énfasis en Derecho Ambiental, y Máster en Derecho Penal y Procesal Penal por el Instituto de Estudios Jurídicos de Panamá. Ha sido defensor público, miembro de la Comisión de Asuntos Indígenas del Colegio de Abogados, y panelista invitado en temas de acceso a la justicia para pueblos indígenas. Su trabajo combina la ética profesional con un enfoque humano y social del Derecho.",
             image: "/images/Manuelt.jpeg",
           },
-          
+
           {
             name: "Lic. Ronny Romero Ruiz.",
             role: "Socio de Legal Innova CR",
@@ -294,9 +281,6 @@ export const LanguageProvider = ({ children }) => {
         },
       },
 
-      // ======================================================
-      // 📞 CONTACTO
-      // ======================================================
       contact: {
         tagline: "Estamos Aquí Para Ti",
         title: "Hablemos de Tu Caso",
@@ -319,7 +303,7 @@ export const LanguageProvider = ({ children }) => {
             link: "Ver Mapa",
           },
         },
-          
+
         success: "✅ Mensaje enviado correctamente",
           error: "❌ Error al enviar el mensaje. Intenta nuevamente.",
 
@@ -361,9 +345,6 @@ export const LanguageProvider = ({ children }) => {
 
 
 
-    // ======================================================
-    // 🇬🇧 INGLÉS
-    // ======================================================
     en: {
       home: {
         trust: "Trusted Representation",
@@ -388,9 +369,6 @@ export const LanguageProvider = ({ children }) => {
         bufetesDescription: "Strategic alliances with trusted legal firms.",
       },
 
-      // ======================================================
-      // ⚖️ PRACTICE AREAS
-      // ======================================================
       practiceAreas: {
         mainTitle: "Areas of Expertise",
         subtitle:
@@ -493,9 +471,6 @@ export const LanguageProvider = ({ children }) => {
         },
       },
 
-      // ======================================================
-      // 👥 TEAM (ENGLISH)
-      // ======================================================
       teamPage: {
         mainTitle: "Who We Are",
         subtitle:
@@ -518,7 +493,7 @@ export const LanguageProvider = ({ children }) => {
             bio: "MSc. Manuel Emilio Soto Aguilar is a lawyer committed to justice and education. He holds a Law degree from the University of Costa Rica with a focus on Environmental Law, and a Master’s in Criminal and Procedural Law from the Institute of Legal Studies of Panama. He has served as a public defender, a member of the Indigenous Affairs Commission of the Bar Association, and a guest panelist on access to justice for indigenous peoples. His work combines professional ethics with a human and social vision of law.",
             image: "/images/Manuelt.jpeg",
           },
-          
+
           {
             name: "Lic. Ronny Romero Ruiz",
             role: "Partner of Legal Innova CR",
@@ -547,9 +522,6 @@ export const LanguageProvider = ({ children }) => {
         },
       },
 
-      // ======================================================
-      // 📞 CONTACT (ENGLISH)
-      // ======================================================
       contact: {
         tagline: "We’re Here for You",
         title: "Let’s Talk About Your Case",
@@ -608,15 +580,12 @@ export const LanguageProvider = ({ children }) => {
         },
       },
     },
-    
 
 
 
 
 
-    // ======================================================
-    // 🇬🇧 FRANCES
-    // ======================================================
+
     fr: {
       home: {
         trust: "Représentation de Confiance",
@@ -642,9 +611,6 @@ export const LanguageProvider = ({ children }) => {
 
 
 
-      // ======================================================
-      // ⚖️DOMAINES DE PRATIQUE FRANCES
-      // ======================================================
       practiceAreas: {
         mainTitle: "Domaines de Spécialisation",
         subtitle:
@@ -746,10 +712,7 @@ export const LanguageProvider = ({ children }) => {
         },
       },
 
-      
-      // ======================================================
-      // 👥 ÉQUIPE FRANCES
-      // ======================================================
+
       teamPage: {
         mainTitle: "Qui Sommes-Nous ?",
         subtitle:
@@ -772,7 +735,7 @@ export const LanguageProvider = ({ children }) => {
             bio: "Le MSc. Manuel Emilio Soto Aguilar est un avocat passionné par la justice et l’enseignement. Licencié en droit de l’Université du Costa Rica, spécialisé en droit de l’environnement, et titulaire d’un master en droit pénal et procédural pénal de l’Institut d’études juridiques du Panama. Ancien défenseur public, membre de la Commission des affaires autochtones du Barreau des avocats et intervenant sur l’accès à la justice pour les peuples autochtones, il conjugue éthique professionnelle et vision humaine du droit.",
             image: "/images/Manuelt.jpeg",
           },
-          
+
           {
             name: "Lic. Ronny Romero Ruiz.",
             role: "Associé de Legal Innova CR",
@@ -800,12 +763,9 @@ export const LanguageProvider = ({ children }) => {
           ],
         },
       },
-      
 
 
-      // ======================================================
-      // 📞 CONTACTE FRANCES
-      // ======================================================  
+
       contact: {
         tagline: "Nous sommes là pour vous",
         title: "Parlons de votre affaire",
@@ -834,7 +794,7 @@ export const LanguageProvider = ({ children }) => {
           asesoria: "Documentation complète",
           abogado: "Conseil personnalisé",
         },
-        
+
         form: {
           title: "Envoyez-nous un message",
           subtitle: "Remplissez le formulaire et nous vous contacterons bientôt.",
@@ -865,9 +825,6 @@ export const LanguageProvider = ({ children }) => {
     },
   };
 
-  // ======================================================
-  // 🔁 EXPORT CONTEXT
-  // ======================================================
   const value = { language, toggleLanguage, translations };
   return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;
 };

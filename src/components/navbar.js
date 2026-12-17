@@ -13,7 +13,6 @@ export default function Navbar() {
     window.scrollTo(0, 0);
   };
 
-  // Textos según idioma
   const texts = {
   es: {
     home: "Inicio",
@@ -42,7 +41,7 @@ export default function Navbar() {
   return (
     <nav className="sticky top-0 z-50 bg-white/50 backdrop-blur-md shadow-sm px-6 py-4">
       <div className="flex items-center justify-between">
-        {/* Logo */}
+
         <Link
           to="/"
           className="flex items-center gap-3 no-underline"
@@ -61,7 +60,7 @@ export default function Navbar() {
           </div>
         </Link>
 
-        {/* Botón de menú hamburguesa */}
+
         <button
           className="sm:hidden text-3xl text-[#1E2E45]"
           onClick={() => setMenuOpen(!menuOpen)}
@@ -70,7 +69,7 @@ export default function Navbar() {
           {menuOpen ? <HiOutlineX /> : <HiOutlineMenu />}
         </button>
 
-        {/* Navegación escritorio */}
+
         <div className="hidden sm:flex items-center gap-4">
           <Link
             to="/"
@@ -100,11 +99,11 @@ export default function Navbar() {
           >
             {t.contact}
           </Link>
-        
+
         </div>
       </div>
 
-      {/* Menú móvil */}
+
       {menuOpen && (
         <div className="flex flex-col gap-3 mt-4 sm:hidden">
           <Link

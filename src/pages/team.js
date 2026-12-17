@@ -7,7 +7,6 @@ export default function TeamPage() {
   const { language, translations } = useLanguage();
   const t = translations?.[language]?.teamPage;
 
-  // === Estado expandido, reactivo al cambio de idioma ===
   const [expandido, setExpandido] = useState([]);
 
   useEffect(() => {
@@ -16,7 +15,6 @@ export default function TeamPage() {
     }
   }, [t]);
 
-  // === Evita render vacío mientras cargan traducciones ===
   if (!t)
     return (
       <div className="flex items-center justify-center h-screen text-gray-500 text-xl">
@@ -34,14 +32,14 @@ export default function TeamPage() {
 
   return (
     <div className="min-h-screen flex flex-col font-sans bg-[#ffffff] text-[#1E2E45]">
-      {/* === ENCABEZADO === */}
+
       <div className="w-full h-32 bg-[#0B1C2C] flex items-center justify-center">
         <h2 className="text-3xl md:text-4xl font-bold text-white">
           Legal Innova Costa Rica
         </h2>
       </div>
 
-      {/* === SECCIÓN 1: Quiénes somos === */}
+
       <section className="relative px-6 md:px-20 py-24 overflow-hidden">
         <div
           className="absolute inset-0 bg-gradient-to-br from-[#F4F1ED] via-[#F9FAFB] to-[#E6E6E6]"
@@ -96,7 +94,7 @@ export default function TeamPage() {
         </div>
       </section>
 
-      {/* === SECCIÓN 2: Nuestros Socios === */}
+
       <section
         className="relative px-6 md:px-20 py-24 overflow-hidden text-white bg-black bg-fixed bg-cover bg-center"
         style={{ backgroundImage: "url('/images/FondoTeam.png')" }}
@@ -153,7 +151,7 @@ export default function TeamPage() {
                   {isExpanded ? texto : textoCorto}
                 </p>
 
-                {/* === BOTÓN MULTILENGUAJE === */}
+
                 <button
                   onClick={() => toggleExpand(index)}
                   className="mt-auto px-6 py-2.5 text-sm font-semibold rounded-md border border-[#0B1C2C] bg-[#0B1C2C]/80 text-white hover:bg-white hover:text-[#0B1C2C] transition-all duration-300 ease-in-out shadow-md hover:shadow-[#0B1C2C]/40 hover:-translate-y-0.5"
@@ -176,10 +174,10 @@ export default function TeamPage() {
         </div>
       </section>
 
-      {/* === SECCIÓN 3: Misión, Visión, Valores === */}
+
       <section
         className="relative px-6 md:px-20 py-24 overflow-hidden bg-cover bg-fixed bg-center bg-no-repeat"
-        
+
       >
         <motion.div
           initial={{ opacity: 0, y: 50 }}
