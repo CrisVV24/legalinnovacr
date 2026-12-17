@@ -2,6 +2,10 @@
 
 Sitio web de Legal Innova desarrollado con React.
 
+## Página web desplegada
+
+Sitio web desplegado: [https://legalinnovacr.com](https://legalinnovacr.com)
+
 ## Requisitos
 
 - Node.js
